@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>rappvision — local-first video</title>
+  <meta name="description" content="A pure static, local-first YouTube-style video browser powered by public GitHub channel repos.">
+  <link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body data-page="index">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="rappvision home">
+      <span class="brand-mark">✱</span>
+      <span>rappvision</span>
+    </a>
+    <nav class="top-nav" aria-label="Primary">
+      <a href="index.html">Browse</a>
+      <a href="template/README.md">Channel template</a>
+      <a href="README.md">Docs</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Static video commons</p>
+      <h1>A local-first YouTube where channels are public GitHub repos.</h1>
+      <p class="lede">rappvision keeps a small registry, then streams videos from each channel's raw files or Pages URLs. No backend, no fake metrics, no platform lock-in.</p>
+    </section>
+
+    <section class="panel controls" aria-label="Browse controls">
+      <label class="field">
+        <span>Search</span>
+        <input id="searchInput" type="search" placeholder="Search titles, descriptions, channels" autocomplete="off">
+      </label>
+      <label class="field">
+        <span>Channel</span>
+        <select id="channelFilter">
+          <option value="all">All channels</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="status-line" id="statusLine" role="status" aria-live="polite">Loading channels…</section>
+    <section class="notice-list" id="noticeList" aria-live="polite"></section>
+    <section class="video-grid" id="videoGrid" aria-label="Videos"></section>
+    <section class="empty-state hidden" id="emptyState">
+      <p class="eyebrow">No videos</p>
+      <h2>Nothing matches yet.</h2>
+      <p>Try a different search or channel filter. Unreachable channels are skipped rather than crashing the page.</p>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+ :root {
+  --cream: #FAF9F5;
+  --ink: #141413;
+  --coral: #CC785C;
+  --tile: #EFE9DE;
+  --navy: #181715;
+  --line: rgba(20, 20, 19, .12);
+  --muted: rgba(20, 20, 19, .66);
+  --shadow: 0 16px 40px rgba(84, 58, 41, .10);
+  --serif: ui-serif, "EB Garamond", Georgia, serif;
+  --sans: ui-sans-serif, -apple-system, "Inter", system-ui, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: ui-monospace, "JetBrains Mono", Menlo, Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--cream); color: var(--ink); font-family: var(--sans); }
+body { margin: 0; min-width: 0; overflow-x: hidden; }
+a { color: inherit; text-decoration-color: rgba(204, 120, 92, .5); text-underline-offset: .18em; }
+a:hover { color: var(--coral); }
+img, video { max-width: 100%; display: block; }
+button, input, select { font: inherit; color: inherit; }
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem clamp(1rem, 4vw, 2.5rem);
+  border-bottom: 1px solid var(--line);
+  min-width: 0;
+}
+.brand { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--serif); font-size: clamp(1.55rem, 6vw, 2.1rem); letter-spacing: -.045em; text-decoration: none; min-width: 0; }
+.brand-mark { color: var(--coral); font-family: var(--mono); font-size: .7em; }
+.top-nav { display: flex; gap: .85rem; flex-wrap: wrap; justify-content: flex-end; min-width: 0; font-size: .92rem; }
+.top-nav a { overflow-wrap: anywhere; }
+
+main { width: min(1180px, 100%); margin: 0 auto; padding: clamp(1rem, 4vw, 2.5rem); min-width: 0; }
+.hero, .channel-hero { padding: clamp(1.5rem, 7vw, 5rem) 0 clamp(1rem, 4vw, 2rem); min-width: 0; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; letter-spacing: -.045em; line-height: .96; margin: 0; overflow-wrap: anywhere; }
+h1 { font-size: clamp(2.7rem, 12vw, 7.2rem); max-width: 12ch; }
+h2 { font-size: clamp(2rem, 8vw, 4rem); }
+h3 { font-size: 1.55rem; line-height: 1.05; }
+.lede, .description { color: var(--muted); font-size: clamp(1rem, 3vw, 1.2rem); line-height: 1.6; max-width: 68ch; overflow-wrap: anywhere; }
+.eyebrow { font-family: var(--mono); text-transform: uppercase; letter-spacing: .14em; font-size: .75rem; color: var(--muted); margin: 0 0 .8rem; overflow-wrap: anywhere; }
+.eyebrow::before { content: "✱ "; color: var(--coral); }
+
+.panel { background: var(--tile); border: 1px solid var(--line); border-radius: 24px; box-shadow: var(--shadow); }
+.controls { display: grid; grid-template-columns: 1fr; gap: 1rem; padding: 1rem; margin: 1rem 0; }
+.field { display: grid; gap: .45rem; min-width: 0; }
+.field span { font-family: var(--mono); font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.field input, .field select { width: 100%; min-width: 0; border: 1px solid var(--line); border-radius: 999px; background: var(--cream); padding: .85rem 1rem; outline-color: var(--coral); }
+
+.status-line, .notice { font-family: var(--mono); font-size: .82rem; color: var(--muted); overflow-wrap: anywhere; }
+.status-line { margin: 1rem 0; }
+.notice-list { display: grid; gap: .55rem; margin: .75rem 0; }
+.notice { border: 1px solid var(--line); background: rgba(239, 233, 222, .55); border-radius: 16px; padding: .75rem .9rem; }
+
+.video-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; margin: 1.25rem 0 3rem; min-width: 0; }
+.video-card { background: var(--tile); border: 1px solid var(--line); border-radius: 24px; overflow: hidden; box-shadow: var(--shadow); min-width: 0; }
+.thumb-link, .thumb-placeholder { position: relative; display: block; aspect-ratio: 16 / 9; background: var(--navy); color: var(--cream); overflow: hidden; }
+.thumb-link img, .thumb-placeholder img { width: 100%; height: 100%; object-fit: cover; opacity: .96; }
+.duration, .planned-badge { position: absolute; right: .65rem; bottom: .65rem; font-family: var(--mono); font-size: .72rem; background: rgba(24, 23, 21, .86); color: var(--cream); border: 1px solid rgba(250, 249, 245, .16); border-radius: 999px; padding: .28rem .5rem; }
+.planned-badge { background: var(--coral); color: var(--ink); }
+.card-body { padding: 1rem; min-width: 0; }
+.card-body p { margin: .65rem 0 0; color: var(--muted); line-height: 1.45; overflow-wrap: anywhere; }
+.card-title { text-decoration: none; }
+.meta-row { font-family: var(--mono); color: var(--muted); font-size: .78rem; line-height: 1.5; overflow-wrap: anywhere; }
+
+.watch-layout { display: grid; grid-template-columns: 1fr; gap: 1.25rem; min-width: 0; }
+.player-shell { background: var(--navy); border: 1px solid var(--line); border-radius: 24px; overflow: hidden; box-shadow: var(--shadow); min-width: 0; }
+.player-shell video { width: 100%; aspect-ratio: 16 / 9; background: var(--navy); }
+.player-placeholder { aspect-ratio: 16 / 9; display: grid; place-items: center; color: var(--cream); padding: 1rem; text-align: center; }
+.watch-meta, .more-panel { min-width: 0; }
+.more-panel { background: var(--tile); border: 1px solid var(--line); border-radius: 24px; padding: 1rem; }
+.mini-list { display: grid; gap: .8rem; }
+.mini-card { display: grid; grid-template-columns: 92px 1fr; gap: .75rem; align-items: center; min-width: 0; }
+.mini-card img, .mini-thumb { width: 92px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; background: var(--navy); }
+.mini-card a { font-family: var(--serif); font-size: 1.15rem; letter-spacing: -.03em; min-width: 0; overflow-wrap: anywhere; }
+
+.empty-state { border: 1px solid var(--line); border-radius: 24px; background: var(--tile); padding: clamp(1rem, 5vw, 2rem); margin: 1rem 0; box-shadow: var(--shadow); }
+.hidden { display: none !important; }
+
+@media (min-width: 680px) {
+  .controls { grid-template-columns: minmax(0, 1fr) minmax(220px, .35fr); padding: 1.25rem; }
+  .video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 980px) {
+  .video-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .watch-layout { grid-template-columns: minmax(0, 1fr) 320px; }
+  .player-shell, .watch-meta { grid-column: 1; }
+  .more-panel { grid-column: 2; grid-row: 1 / span 2; align-self: start; }
+}

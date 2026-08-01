@@ -1,0 +1,10 @@
+{
+  "schema": "rappvision/1.0",
+  "channels": [
+    {
+      "owner": "kody-w",
+      "repo": "rappvision-learnwithkody",
+      "ref": "main"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "slug": "sample-channel",
+  "title": "Sample channel",
+  "description": "A copy-paste starting point for a public rappvision channel repo.",
+  "home": "https://github.com/your-name/your-rappvision-channel",
+  "baseUrl": "https://your-name.github.io/your-rappvision-channel/",
+  "videos": [
+    {
+      "id": "sample-video",
+      "title": "Sample video",
+      "description": "Replace this entry with a real MP4 and poster you control.",
+      "duration": "0m10s",
+      "poster": "poster.jpg",
+      "src": "sample.mp4",
+      "status": "published"
+    },
+    {
+      "id": "planned-example",
+      "title": "Planned example",
+      "description": "Planned videos have no src and render as non-playable placeholders.",
+      "status": "planned"
+    }
+  ]
+}

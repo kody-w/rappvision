@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Watch — rappvision</title>
+  <meta name="description" content="Watch a rappvision video streamed from a public channel repo or Pages URL.">
+  <link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body data-page="watch">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="rappvision home"><span class="brand-mark">✱</span><span>rappvision</span></a>
+    <nav class="top-nav" aria-label="Primary"><a href="index.html">Browse</a><a href="README.md">Docs</a></nav>
+  </header>
+
+  <main>
+    <section class="status-line" id="statusLine" role="status" aria-live="polite">Loading video…</section>
+    <section class="notice-list" id="noticeList" aria-live="polite"></section>
+
+    <article class="watch-layout hidden" id="watchLayout">
+      <div class="player-shell" id="playerShell"></div>
+      <div class="watch-meta">
+        <p class="eyebrow" id="watchChannel"></p>
+        <h1 id="watchTitle"></h1>
+        <p class="description" id="watchDescription"></p>
+        <p class="meta-row" id="watchMeta"></p>
+      </div>
+      <aside class="more-panel">
+        <p class="eyebrow">More from this channel</p>
+        <div class="mini-list" id="moreList"></div>
+      </aside>
+    </article>
+
+    <section class="empty-state hidden" id="emptyState">
+      <p class="eyebrow">Unavailable</p>
+      <h2>This video could not be loaded.</h2>
+      <p>It may be planned, missing, or from a channel that is currently unreachable.</p>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
